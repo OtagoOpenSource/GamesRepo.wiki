@@ -11,7 +11,8 @@ So far we have decided to implement a "Space Battle" game. More is explained abo
 ![Otago Open Source games splash](http://i45.tinypic.com/14v78cm.png)
 
 ## Jenkins
-![jenkins logo](http://jenkins-ci.org/sites/default/files/jenkins_logo.png)
+
+[![jenkins logo](http://jenkins-ci.org/sites/default/files/jenkins_logo.png)](http://timatooth.com:8080/job/Otago%20Open%20Source%20Graphics/)
 
 Once we begin pushing content to GitHub, we can tell it to sent a notification to a build server to compile the latest updates. Email notifications can be sent out when something breaks the build. This will save testers from needing to compile the game themselves on their computer to run it. Bugs can be referenced to a specific build # which increments after each change in the game. I already have a Jenkins CI server set up ready to go once we have code to build.
 
