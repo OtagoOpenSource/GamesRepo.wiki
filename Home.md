@@ -1,7 +1,18 @@
-Welcome to the Games Repo wiki! All ideas, possible features can be added here.
+# Welcome to the Games Repo wiki! 
+
+All ideas, possible features can be added here.
 
 We decided to try keep things simple first. Starting with a large game would probably by a slow grueling process when most of the time is spent of content creation such as the 3D models, textures, sounds etc.
 
 It would be great if everyone just added their thoughts, ideas or whatever to share and discuss.
 
-So far we have decided to implement a "Space Battle" game. More is explained about the concept here. TODO: Add Satellite Game page.
+So far we have decided to implement a "Space Battle" game. More is explained about the [space game concept here](https://github.com/OtagoOpenSource/GamesRepo/wiki/Game:--Codename-%27Satellite%27).
+
+![Otago Open Source games splash](http://i45.tinypic.com/14v78cm.png)
+
+## Jenkins
+![jenkins logo](http://jenkins-ci.org/sites/default/files/jenkins_logo.png)
+
+Once we begin pushing content to GitHub, we can tell it to sent a notification to a build server to compile the latest updates. Email notifications can be sent out when something breaks the build. This will save testers from needing to compile the game themselves on their computer to run it. Bugs can be referenced to a specific build # which increments after each change in the game. I already have a Jenkins CI server set up ready to go once we have code to build.
+
+For those interested in how it works, jME SDK automatically creates an ant build script when a project is created. When a 'push' is sent to the git repository, GitHub sends a 'service hook' to Jenkins which runs the script immediately and displays the output in a fancy web page. It also archives the jar files and can do post-build steps such as producing a "latest build" download link page. 
