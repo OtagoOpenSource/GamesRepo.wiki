@@ -18,4 +18,4 @@ Other variant:
 ![Satellite game concept image](http://i47.tinypic.com/28st3wg.jpg)
 
 
-![Inspiration](http://www.christopherjonassen.com/8369/98686/projects/devour Inspiration) for planetoid textures.
+[Inspiration](http://www.christopherjonassen.com/8369/98686/projects/devour) for planetoid textures.
