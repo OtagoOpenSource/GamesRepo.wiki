@@ -36,4 +36,5 @@ To add planets, either change the default solar system, add a new system and add
 2. Follow the steps for modifying an existing system above to add planets to your new solar system.
 
 **Add a random planet:**
+
 You can left-click to have a random planet added to the current solar system.
