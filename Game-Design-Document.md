@@ -38,7 +38,11 @@ Unreal tournament-like match where two players battle it out in a 3D multi-plane
 
 # Artwork
 
+-- Sketches, storyboards
+
 # Music and sounds
+
+-- Describe sounds, music type, mood
 
 # Development Tools
 
