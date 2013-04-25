@@ -6,8 +6,17 @@ This document is a specific set of instructions (and a cheatsheet) for OtagoOpen
 
 # Repository structure
 
-The main repository for this project is the Otago Open Source (OOS) repository located on GitHub at [https://github.com/OtagoOpenSource/GamesRepo.git](https://github.com/OtagoOpenSource/GamesRepo).
+The main repository for this project is the Otago Open Source (OOS) repository located on GitHub at [https://github.com/OtagoOpenSource/GamesRepo.git](https://github.com/OtagoOpenSource/GamesRepo.git).
 
+In order to contribute, you will need to create two other repositories that mirror the main OOS repository.
+
+First, you need to fork the OOS repository to your GitHub account.
+
+## Fork OOS repository
+
+1. Go to [https://github.com/OtagoOpenSource/GamesRepo.git](https://github.com/OtagoOpenSource/GamesRepo.git) and press the **Fork** button.
+
+2. 
 
 
 
