@@ -12,9 +12,6 @@ In order to contribute, you will need to create two other repositories that mirr
 
 First, you need to fork the OOS repository to your GitHub account, then clone your forked repository to your local computer.
 
-![Repository setup](github1.png)
-
-
 ## Fork OOS/GamesRepo
 
 1. Go to [https://github.com/OtagoOpenSource/GamesRepo.git](https://github.com/OtagoOpenSource/GamesRepo.git) and press the **Fork** button.
@@ -23,7 +20,12 @@ First, you need to fork the OOS repository to your GitHub account, then clone yo
 
 ## Clone your GamesRepo fork
 
-1. In the 
+1. From the terminal on your machine, in the directory where you want to have your game code (repository) to reside, issue the following command
+`$ git clone https://github.com/<your username>/GamesRepo.git`
+
+
+
+![Repository setup](github1.png)
 
 
 ![Synchronisation](github2.png)
