@@ -16,7 +16,7 @@ So far we have decided to implement a "Space Battle" game. More is explained abo
 
 If you want to contribute, you may want to take a look at the [instructions](https://github.com/OtagoOpenSource/GamesRepo/wiki/GitHub-Development-Instructions) on our development and version control scheme works over github for this project.
 
-To help you get an idea on our software architecture, refer to the [Software Design Document](https://github.com/OtagoOpenSource/GamesRepo/wiki/Software-Design-Document)
+To an idea of our software architecture, refer to the [Software Design Document](https://github.com/OtagoOpenSource/GamesRepo/wiki/Software-Design-Document)
 
 ## Jenkins
 
