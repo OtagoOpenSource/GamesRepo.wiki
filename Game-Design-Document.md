@@ -14,7 +14,7 @@ Unreal tournament-like match where two players battle it out in a 3D multi-plane
 
 # Objective
 
-# Gameplay 
+# Gameplay and mechanics
 
 -- Single, mutli-player?
 
