@@ -8,8 +8,6 @@ It would be great if everyone just added their thoughts, ideas or whatever to sh
 
 [Game Design Document](https://github.com/OtagoOpenSource/GamesRepo/wiki/Game-Design-Document)
 
-[Software Design Document](Software-Design-Document)
-
 So far we have decided to implement a "Space Battle" game. More is explained about the [space game concept here](https://github.com/OtagoOpenSource/GamesRepo/wiki/Game:--Codename-%27Satellite%27).
 
 ![Otago Open Source games splash](http://i45.tinypic.com/14v78cm.png)
@@ -17,6 +15,8 @@ So far we have decided to implement a "Space Battle" game. More is explained abo
 ## Development
 
 If you want to contribute, you may want to take a look at the [instructions](https://github.com/OtagoOpenSource/GamesRepo/wiki/GitHub-Development-Instructions) on our development and version control scheme works over github for this project.
+
+To help you get an idea on our software architecture, refer to the [Software Design Document](https://github.com/OtagoOpenSource/GamesRepo/wiki/Software-Design-Document)
 
 ## Jenkins
 
