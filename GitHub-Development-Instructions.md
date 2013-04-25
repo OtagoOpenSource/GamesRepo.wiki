@@ -25,9 +25,15 @@ First, you need to fork the OOS repository to your GitHub account, then clone yo
 
 2. A repository will be created in the GamesRepo directory and the latest version of the code will be checked out. 
 
-At this point, 
+## Development process workflow
+
+At this point, you should have two copies of the OOS GamesRepo as shown in the figure below. 
 
 ![Repository setup](github1.png)
+
+On your local machine, you can open the game project in jMonkey SDK by going to the GamesRepo directory where your local cloned repository resides.  Whenever you decide to write/modify code, you should create a branch in your local GamesRepo, and check in those changes as many time as you like.  Once you're ready to.
+
+After you make changes to the code, you can check-in those changes to your local repository.   
 
 
 ![Synchronisation](github2.png)
