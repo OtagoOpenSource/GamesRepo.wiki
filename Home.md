@@ -14,6 +14,10 @@ So far we have decided to implement a "Space Battle" game. More is explained abo
 
 ![Otago Open Source games splash](http://i45.tinypic.com/14v78cm.png)
 
+## Development
+
+If you want to contribute, you may want to take a look at the [instructions](GitHub Development Instructions) on our development and version control scheme works over github for this project.
+
 ## Jenkins
 
 [![jenkins logo](http://jenkins-ci.org/sites/default/files/jenkins_logo.png)](http://timatooth.com:8080/job/Otago%20Open%20Source%20Graphics/)
