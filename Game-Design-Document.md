@@ -17,4 +17,11 @@ Unreal tournament-like match where two players battle it out in a 3D multi-plane
 
 # Gameplay 
 
--- 
+# Game elements
+
+-- Menu design?
+-- Options
+
+# Development Tools
+
+-- Things to help out with development and debugging
