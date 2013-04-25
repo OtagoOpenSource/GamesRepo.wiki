@@ -21,7 +21,7 @@ First, you need to fork the OOS repository to your GitHub account, then clone yo
 ## Clone your GamesRepo fork to your local machine
 
 1. From the terminal on your machine, in the directory where you want to have your game code (repository) to reside, issue the following command
-```
+```bash
 $ git clone https://github.com/<your username>/GamesRepo.git
 ```
 
