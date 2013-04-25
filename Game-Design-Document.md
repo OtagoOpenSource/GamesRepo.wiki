@@ -24,13 +24,17 @@ Unreal tournament-like match where two players battle it out in a 3D multi-plane
 
 ## World 
 
--- Levels?
-
 ## Characters
 
 ## Controls
 
 ## Menus    
+
+# Detailed level design
+
+## Level 1
+
+## Level 2
 
 # AI 
 
