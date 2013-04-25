@@ -6,7 +6,7 @@ We decided to try keep things simple first. Starting with a large game would pro
 
 It would be great if everyone just added their thoughts, ideas or whatever to share and discuss:
 
-[Game Design Document](Game-Design-Document)
+[Game Design Document](https://github.com/OtagoOpenSource/GamesRepo/wiki/Game-Design-Document)
 
 [Software Design Document](Software-Design-Document)
 
