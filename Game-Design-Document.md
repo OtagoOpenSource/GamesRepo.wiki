@@ -22,11 +22,23 @@ Unreal tournament-like match where two players battle it out in a 3D multi-plane
 
 # Game elements
 
--- Menu design?
-
--- Planet collisions?
+## World 
 
 -- Levels?
+
+## Characters
+
+## Controls
+
+## Menus    
+
+# Other things
+
+## Planet collisions?
+
+# Artwork
+
+# Music and sounds
 
 # Development Tools
 
