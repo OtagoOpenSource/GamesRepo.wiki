@@ -17,12 +17,15 @@ Unreal tournament-like match where two players battle it out in a 3D multi-plane
 # Gameplay 
 
 -- Single, mutli-player?
+
 -- Ability to move around the planetoid system with gravity antigravity gun?
 
 # Game elements
 
 -- Menu design?
+
 -- Planet collisions?
+
 -- Levels?
 
 # Development Tools
