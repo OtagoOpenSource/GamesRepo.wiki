@@ -31,13 +31,28 @@ At this point, you should have two copies of the OOS GamesRepo as shown in the f
 
 ![Repository setup](github1.png)
 
-The local repository is where you will do all your development.  Once you're ready to push your changes, you will push the towards your forked repo first and generate a pull request (the details of all of these are given below, this is just a general overview of the system).  Your forked repo on GitHub can be seen by other member of the team, and so having the proposed changes in there will allow others to review your code.  Once the review is complete, you will complete the pull request and your changes will go into the main repository.
+The local repository is where you will do all your development.  Once you're ready to push your changes, you will push the towards your forked repo first and generate a pull request (the details of all of these are given below, this is just a general overview of the system).  Your forked repo on GitHub can be seen by other member of the team, and so having the proposed changes in there will allow others to review your code.  Once the review is complete, you will complete the pull request and your changes will go into the main repository.  
 
-On your local machine, you can open the game project in jMonkey SDK by going to the GamesRepo directory where your local cloned repository resides.  Whenever you decide to write/modify code, you should create a branch in your local GamesRepo, and check in those changes as many time as you like.  Once you're ready to.
+# Synchronising your local repo
 
-After you make changes to the code, you can check-in those changes to your local repository.   
+## Fetching the latest code from the OOS repo
 
+## Looking at other member's reop
 
 ![Synchronisation](github2.png)
 
+# Development on your local repo
+
+## Create a branch
+
+## Merge to your local master
+
+## Push to your forked repo master
+
+## Generate pull request
+
+# Resolving merge conflicts
+
+
 ![Commits](github3.png)
+
