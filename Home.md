@@ -6,9 +6,9 @@ We decided to try keep things simple first. Starting with a large game would pro
 
 It would be great if everyone just added their thoughts, ideas or whatever to share and discuss:
 
-[Game Design Document](Game Design Document)
+[Game Design Document](Game-Design-Document)
 
-[Software Design Document](Software Design Document)
+[Software Design Document](Software-Design-Document)
 
 So far we have decided to implement a "Space Battle" game. More is explained about the [space game concept here](https://github.com/OtagoOpenSource/GamesRepo/wiki/Game:--Codename-%27Satellite%27).
 
@@ -16,7 +16,7 @@ So far we have decided to implement a "Space Battle" game. More is explained abo
 
 ## Development
 
-If you want to contribute, you may want to take a look at the [instructions](GitHub Development Instructions) on our development and version control scheme works over github for this project.
+If you want to contribute, you may want to take a look at the [instructions](GitHub-Development-Instructions) on our development and version control scheme works over github for this project.
 
 ## Jenkins
 
