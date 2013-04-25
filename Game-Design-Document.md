@@ -32,6 +32,10 @@ Unreal tournament-like match where two players battle it out in a 3D multi-plane
 
 ## Menus    
 
+# AI 
+
+-- If needed
+
 # Other things
 
 ## Planet collisions?
