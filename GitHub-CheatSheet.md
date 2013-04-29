@@ -7,12 +7,12 @@ List remote repositories
 $ git remote -v
 ```
 
-Add main repository as remote called 'upstream'
+Add the main repository as a remote called 'upstream'
 ```bash
 $ git remote add upstream https://github.com/OtagoOpenSource/GamesRepo
 ```
 
-Add other member's repository as remote (where their GitHub username replaces \<musername\>) 
+Add other member's repository as a remote (where their GitHub username replaces \<musername\>) 
 ```bash
 $ git remote add <musername> https://github.com/<musername>/GamesRepo
 ```
