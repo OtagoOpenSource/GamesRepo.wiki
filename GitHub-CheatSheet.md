@@ -1,4 +1,4 @@
-This cheat sheet assumes you're working on you local repository, which is a clone of https://github.com/\<username/GamesRepo (where username is your GitHub username), which has been forked from https://github.com/OtagoOpenSource/GamesRepo (for instructions how to fork the main repository and then clone the fork to your local drive see [[Github Development Instructions]].
+This cheat sheet assumes you're working on you local repository, which is a clone of https://github.com/\<username\>/GamesRepo (where username is your GitHub username), which has been forked from https://github.com/OtagoOpenSource/GamesRepo (for instructions how to fork the main repository and then clone the fork to your local drive see [[Github Development Instructions]].
 
 Add main repository as remote
 ```bash
