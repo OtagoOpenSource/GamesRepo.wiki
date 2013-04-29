@@ -33,7 +33,7 @@ At this point, you should have two copies of the OOS GamesRepo as shown in the f
 
 ![Repository setup](GDI/github1.png)
 
-The local repository is where you will do all your development.  Once you're ready to push your changes, you will push them towards your forked repo first and generate a pull request (the details of all of these are given below, this is just a general overview of the system).  Your forked repo on GitHub can be seen by other member of the team, and so having the proposed changes in there will allow others to review your code.  Once the review is complete, you will complete the pull request and your changes will go into the main repository.  The entire commit process is shown in the figure below.
+The local repository is where you will do all your development.  Once you're ready to push your changes, you will push them towards your forked repo first and generate a pull request (the details of all of these are given below, this is just a general overview of the system).  Your forked repo on GitHub can be seen by other members of the team, and so having the proposed changes in there will allow others to review your code.  Once the review is complete, you will complete the pull request and your changes will go into the main repository.  The entire commit process is shown in the figure below.
 
 ![Commits](GDI/github3.png)
 
