@@ -46,20 +46,24 @@ Commit all changes to current branch
 $ git commit -a -m '<message>'
 ```
 
-# Synchronising with the main repos
+# Synchronising
 
-Update your current branch with changes from main repo
+Update your current branch with changes from the main repo
 ```bash
 $ git pull upstream master
 ```
 
-Update your master branch with change from main repo and push towards your fork
+Update your master branch with changes from the main repo and push towards your fork
 ```bash
 $ git switch master
 $ git pull upstream master
 $ git push origin
 ```
 
+Update current branch with master
+```bash
+$ git rebase master
+```
 
 # Merging and pushing your changes
 
@@ -68,6 +72,11 @@ Merge branch to master
 $ git checkout master
 $ git merge <branch name>
 ```
+Push towards your fork
+```bash
+$ git push
+```
+
 
  
 
