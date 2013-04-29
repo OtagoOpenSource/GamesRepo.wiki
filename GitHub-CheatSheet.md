@@ -35,23 +35,18 @@ $ git fetch <musername>
 $ git checkout -b <local branch name> <musername>/master  
 ```
 
-Create and switch to other member's branch
+Create a branch based on other member's branch and switch to it
 ```bash
 $ git fetch <musername>
 $ git checkout -b <local branch name> <musername>/<remote branch>  
 ```
 
-Commit all changes to current branch
+Commit all changes in the current branch
 ```bash
 $ git commit -a -m '<message>'
 ```
 
 # Synchronising
-
-Update your current branch with changes from the main repo
-```bash
-$ git pull upstream master
-```
 
 Update your master branch with changes from the main repo and push towards your fork
 ```bash
@@ -60,7 +55,7 @@ $ git pull upstream master
 $ git push origin
 ```
 
-Update current branch with master
+Update current branch with changes from the master
 ```bash
 $ git switch <branch name>
 $ git rebase master
