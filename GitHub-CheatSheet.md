@@ -5,7 +5,7 @@ Add main repository as remote
 $ git remote add upstream https://github.com/OtagoOpenSource/GamesRepo
 ```
 
-Add other members (where their GitHub username replaces <musername>) repository as remote
+Add other member's repository as remote (where their GitHub username replaces $<musername>) 
 ```bash
 $ git remote add <musername> https://github.com/<musername>/GamesRepo
 ```
