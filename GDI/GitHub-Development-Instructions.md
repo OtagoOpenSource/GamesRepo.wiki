@@ -42,7 +42,7 @@ The local repository is where you will do all your development.  Once you're rea
 
 ## Fetching the latest code from the OOS repo
 
-## Looking at other member's reop
+## Looking at other member's repo
 
 ![Synchronisation](GDI/github2.png)
 
