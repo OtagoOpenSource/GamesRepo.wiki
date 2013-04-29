@@ -7,7 +7,7 @@ List remote repositories
 $ git remote -v
 ```
 
-Add main repository as remote
+Add main repository as remote called 'upstream'
 ```bash
 $ git remote add upstream https://github.com/OtagoOpenSource/GamesRepo
 ```
