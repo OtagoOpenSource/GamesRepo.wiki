@@ -16,7 +16,7 @@ First, you need to fork the OOS repository to your GitHub account, then clone yo
 
 1. Go to [https://github.com/OtagoOpenSource/GamesRepo.git](https://github.com/OtagoOpenSource/GamesRepo.git) and press the **Fork** button.
 
-2. Follow the instructions, the default options should create a GamesRepo repository at the following location https://github.com/ \< your username \> /GamesRepo.git
+2. Follow the instructions, the default options should create a GamesRepo repository at the following location https://github.com/\< your username \> /GamesRepo.git
 
 ## Clone your GamesRepo fork to your local machine
 
