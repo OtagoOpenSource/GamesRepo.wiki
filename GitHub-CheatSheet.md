@@ -5,14 +5,20 @@ Add main repository as remote
 $ git remote add upstream https://github.com/OtagoOpenSource/GamesRepo
 ```
 
-Add other members (where their GitHub username replaces musername) repository as remote
+Add other members (where their GitHub username replaces <musername>) repository as remote
 ```bash
-$ git remote add musername https://github.com/musername/GamesRepo
+$ git remote add <musername> https://github.com/<musername>/GamesRepo
 ```
 
 List remote repositories
 ```bash
 $ git remote -v
 ```
+
+Create and revert to a branch
+```bash
+$ git branch -v
+```
+
 
 
