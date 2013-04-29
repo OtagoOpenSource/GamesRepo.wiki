@@ -29,7 +29,7 @@ Create and switch to a branch
 $ git checkout -b <branch name>
 ```
 
-Create and switch to other member's master
+Create a branch based on other member's master and switch to it
 ```bash
 $ git fetch <musername>
 $ git checkout -b <local branch name> <musername>/master  
