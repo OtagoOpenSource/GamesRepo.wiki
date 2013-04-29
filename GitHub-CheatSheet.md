@@ -62,6 +62,7 @@ $ git push origin
 
 Update current branch with master
 ```bash
+$ git switch <branch name>
 $ git rebase master
 ```
 
