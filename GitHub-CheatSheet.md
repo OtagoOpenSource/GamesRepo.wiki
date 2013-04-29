@@ -46,7 +46,7 @@ Commit all changes to current branch
 $ git commit -a -m '<message>'
 ```
 
-# Synchronising with other repos
+# Synchronising with the main repos
 
 Update your current branch with changes from main repo
 ```bash
