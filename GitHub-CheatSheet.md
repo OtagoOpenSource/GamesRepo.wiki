@@ -15,10 +15,33 @@ List remote repositories
 $ git remote -v
 ```
 
-Create and revert to a branch
+See all branches (including remote repositories)
 ```bash
-$ git branch -v
+$ git branch -a
 ```
+
+Create and switch to a branch
+```bash
+$ git checkout -b <branch name>
+```
+
+Create and switch to other member's branch
+```bash
+$ git checkout -b <local branch name> <musername>/<remote branch>  
+```
+
+Commit all changes to current branch
+```bash
+$ git commit -a -m '<message>'
+```
+
+Merge branch to master
+```bash
+$ git checkout master
+$ git merge <branch name>
+```
+
+ 
 
 
 
