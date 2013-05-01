@@ -12,8 +12,10 @@
 
 ## Packages
 
--- Package names and their functional description
-
+* nz.ac.otago.oosg.states
+* nz.ac.otago.oosg.gui
+* nz.ac.otago.oosg.entities
+* nz.ac.otago.oosg.support
 
 ## Package A
 
