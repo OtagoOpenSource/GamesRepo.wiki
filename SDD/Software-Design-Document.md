@@ -40,7 +40,7 @@ Variables: mass, position, velocity, acceleration - used for placement of the ob
 
 Variables: geo - Geometry that specifies how object looks
 
-Methods: simGrav(tpf) - simulates movement due to gravity of all the children of this node
+Methods: simGrav(tpf) - simulates movement due to gravity of all the children of this node, tpf is the length of time since the last frame
 
 ### Planet class
 Extends Celestial
@@ -56,6 +56,7 @@ Variables: cam/flycam
 
 ### Level class
 
+Add planets to the level, background and other objects.
 
 ## nz.ac.otago.oosg.support
 
