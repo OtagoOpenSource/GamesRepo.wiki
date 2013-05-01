@@ -22,13 +22,28 @@
 This package implements different state machines that control the game.  Currently there are two state machines: one that control game menus and one that simulates a planetary system (the actual game)
 
 ### GameState class
+Extends jme3's AbstractAppSate
 
-### MainMenuState Class
+### MainMenuState class
+Extends jme3's AbstractAppSate
 
 ## nz.ac.otago.oosg.gui
 
+### GuiController class
 
 ## nz.ac.otago.oosg.entities
+
+### Celestial class
+Extends jme3's Node 
+
+### Planet class
+Extends Celestial
+
+### Player class
+Extends Celestial
+
+### Level class
+
 
 ## nz.ac.otago.oosg.support
 
