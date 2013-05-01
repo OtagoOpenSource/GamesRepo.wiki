@@ -1,6 +1,5 @@
 # GitHub Development Instructions
 
-[[_TOC_]]
 
 # Introduction
 
