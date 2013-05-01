@@ -37,7 +37,9 @@ Extends jme3's AbstractAppSate
 Extends jme3's Node 
 
 Variables: 
+
 mass, position, velocity, acceleration - used for placement of the object and simulations
+
 geo - Geometry that specifies how object looks
 
 Methods: 
