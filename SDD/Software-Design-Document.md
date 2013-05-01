@@ -19,7 +19,14 @@
 
 ## nz.ac.otago.oosg.states
 
+This package implements different state machines that control the game.  Currently there are two state machines: one that control game menus and one that simulates a planetary system (the actual game)
+
+### GameState class
+
+### MainMenuState Class
+
 ## nz.ac.otago.oosg.gui
+
 
 ## nz.ac.otago.oosg.entities
 
