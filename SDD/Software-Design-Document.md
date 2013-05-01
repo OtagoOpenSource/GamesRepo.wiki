@@ -51,6 +51,8 @@ Variables: size
 ### Player class
 Extends Celestial
 
+Variables: planet - reference to the planet player is on
+Variables: cam/flycam
 
 ### Level class
 
