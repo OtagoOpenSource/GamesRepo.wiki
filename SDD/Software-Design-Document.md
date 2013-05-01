@@ -36,22 +36,21 @@ Extends jme3's AbstractAppSate
 ### Celestial class
 Extends jme3's Node 
 
-Variables: 
+Variables: mass, position, velocity, acceleration - used for placement of the object and simulations
 
-mass, position, velocity, acceleration - used for placement of the object and simulations
+Variables: geo - Geometry that specifies how object looks
 
-geo - Geometry that specifies how object looks
-
-Methods: 
-simGrav(tpf)
-
+Methods: simGrav(tpf) - simulates movement due to gravity of all the children of this node
 
 ### Planet class
 Extends Celestial
 
-Variables: size
+Variables: size 
+
+
 ### Player class
 Extends Celestial
+
 
 ### Level class
 
