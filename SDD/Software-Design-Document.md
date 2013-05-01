@@ -40,19 +40,22 @@ Variables: mass, position, velocity, acceleration - used for placement of the ob
 
 Variables: geo - Geometry that specifies how object looks
 
-Methods: simGrav(tpf) - simulates movement due to gravity of all the children of this node, tpf is the length of time since the last frame
+Methods: simGrav(tpf) - simulates movement due to gravity of all the children of this node, tpf is the length of time since the last frame, called on every frame update
 
 ### Planet class
 Extends Celestial
 
 Variables: size 
 
+Constructor: Setup up geo for the look of a planet/sun/etc
 
 ### Player class
 Extends Celestial
 
 Variables: planet - reference to the planet player is on
 Variables: cam/flycam
+
+Constructor: Setup up geo for the look of the player
 
 ### Level class
 
