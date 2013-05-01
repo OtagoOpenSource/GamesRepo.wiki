@@ -17,17 +17,14 @@
 * nz.ac.otago.oosg.entities
 * nz.ac.otago.oosg.support
 
-## Package A
+## nz.ac.otago.oosg.states
 
--- Description of the classes implemented in the package, state maintained (object of importance), function, etc...
+## nz.ac.otago.oosg.gui
 
--- API (only the most important stuff, most of the details can be picked up from reading the code)
+## nz.ac.otago.oosg.entities
 
-## Package B
+## nz.ac.otago.oosg.support
 
-.
-.
-.
 
 
 
