@@ -1,5 +1,7 @@
 # GitHub Development Instructions
 
+[[__TOC__]]
+
 # Introduction
 
 This document in not a tutorial on git.  For those not familiar with git it might be a good idea to go through [this excellent git tutorial](http://git-scm.com/book) first.
