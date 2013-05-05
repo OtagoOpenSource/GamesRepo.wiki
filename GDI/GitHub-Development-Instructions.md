@@ -95,11 +95,11 @@ At this point the master branch of your local repository and your forked reposit
 Note: if you just have forked and cloned from the main and forked repository respectively, this synchronisation is not necessary - you probably have the latest version of the code.  At the same time, it doesn't hurt, and before you embark on creating a branch on your local repository, it's always a good idea to synchronise witht the latest version of OOS repository.
 
 
-## Looking at other member's repo
-
 ![Synchronisation](GDI/github2.png)
 
 # Development on your local repo
+
+
 
 ## Create a branch
 
