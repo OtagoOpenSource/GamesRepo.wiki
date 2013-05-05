@@ -201,9 +201,16 @@ You will be asked about your GitHub username and password and the changes will g
 
 ## Generate pull request
 
-In GitHub go to your forked repo and click on the Pull Request button.  
+In GitHub go to your forked repo and click on the Pull Request button.  A page will come up which will ask you to confirm what repository do you want to pull from to where.  Default setting should be the correct one - OOS main will be pulling changes from your forked repository.  Now you will get a page where you can describe what you have done.  If there's an issue created for the work you did you can also link this pull request to an issue by using syntax __#<issue number>__ in your description.
+
+## Wait for a review
+
+Team member who are watching the main repository (and all of them should be) will see your pull request.  You need to wait for code review.  Anybody from the team can do a review - you can ask someone specifically to do a review for you, or just wait until someone does it.  If enough time passes and no one is reviewing your code, just send a reminder e-mail to the team (or make a comment in the issue, or pull request) that you're still waiting.
+
+The reviewer will indicate if any changes should be make by putting comments in your pull request.  If changes are suggest, you can discuss - through comments of the pull request.  If you're given the OK you are almost ready to complete the pull request.  However, you need to give the other members at least two days from the generation of the pull request a chance to review your code.  So, even if you get an OK after an hour since generating your request, wait until the two days is up.  After that, having at least one review (and no other that demand some changes) you can complete the pull request.  Follow the steps on GitHub and your code should end up in the main repository.  Now, everyone else should syncrhonise with their _upstream_ to get your changes.
+
+If your reviewer ask for changes, it is possible to do this without creating a new pull request (you can make changes and incorporate them into the pull request).  However, once your pull request is compete and changes went into the main repo, you need to follow the process from the beginning - create a branch on your local repo, merge to master, push to origin, and generate pull request.  
+
 
 # Resolving merge conflicts
-
-
 
