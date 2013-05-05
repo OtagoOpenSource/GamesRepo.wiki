@@ -151,6 +151,8 @@ At this point your changes have been committed to your branch.  You can switch t
 
 You can commit on your local branch as many times as you want.  
 
+Warning - a very common mistake is for people to forget to __git add__ new files they have created.  You don't notice, because those files are on your local hard drive and so whenever you compile there is no issue.  But if you don't add them to git, all your merges and pushes will be missing those files, and the version in the main repository might fail to compile, because of missing dependencies.  
+
 ## Switching to another branch
 
 There might be a need to switch to another branch - you might want to switch to master to make an update, or perhaps you're working on two things at the same time on different branches.  To switch to another branch issue the following command:
