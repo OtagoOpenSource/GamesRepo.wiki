@@ -42,13 +42,16 @@ The local repository is where you will do all your development.  Once you're rea
 
 # Linking to other repos
 
-When you cloned your forked GitHub repository to your local machine, the local repo automatically sets-up a link to your forked repo, by adding it to the list of remote repositories.  To see the list of current remote repositories do
+When you cloned your forked GitHub repository to your local machine, the local repository automatically sets-up a link to your forked repository, by adding it to the list of remote repositories.  To see the list of current remote repositories use the **git remote ** command.  You should see something like this:
 
 ```bash
 $ git remote -v
-origin	https://github.com/lechszym/GamesRepo.git (fetch)
-origin	https://github.com/lechszym/GamesRepo.git (push)
+origin	https://github.com/<your username>/GamesRepo.git (fetch)
+origin	https://github.com/<your username>/GamesRepo.git (push)
 ```
+
+This means that currently you have one remote repository setup called _origin_, and that's the link to your forked repository.  With time, people will be adding changes to the main repository, and you will need to update your repository to synchronise with the main version of the repository.  Therefore it's a good idea to add the main repository to the list of remotes - we will call this repository __upstream__.  
+
 
 
 
