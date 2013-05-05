@@ -88,22 +88,83 @@ Then it's also a good idea to have you forked repository on GitHub in synch, and
 $ git push origin
 ```
 
-If you're keen on shortcuts, you can just issue __git push__ without specifying the remote: the default remote is assumed to be _origin_)
+If you're keen on shortcuts, you can just issue __git push__ without specifying the remote: the default remote is assumed to be _origin_).  The whole process is illustrated in the diagram below.
+
+![Synchronisation](GDI/github2.png)
+
 
 At this point the master branch of your local repository and your forked repository should be identical to the OOS master.
 
 Note: if you just have forked and cloned from the main and forked repository respectively, this synchronisation is not necessary - you probably have the latest version of the code.  At the same time, it doesn't hurt, and before you embark on creating a branch on your local repository, it's always a good idea to synchronise witht the latest version of OOS repository.
 
 
-![Synchronisation](GDI/github2.png)
 
 # Development on your local repo
 
+We have already mentioned the _master_ branch of a repository.  This is a default, main branch, where you usually keep only working code.  When you develop, it's best to create a different branch, make changes and keep committing them until you're finished, at which point you should merge the branch to main.
 
+## Branching
 
-## Create a branch
+First, if you haven't synchronised your local repository with the main repository recently, synchronise it now - it's always best to work with the latest version of the code.  Now create and switch to a branch.  Pick a branch name that will have some meaning to you, but other than that, the name is completely arbitrary (but must be unique in your local repository).  Typically you will want to branch from your master, so the following set of instructions switches to master first, then creates a branch from it.
 
-## Merge to your local master
+```bash
+$ git switch master
+$ git checkout -b <branch name>
+```
+
+To see the list of branches and the branch you're currently on, use the following command:
+
+```bash
+$ git branch -a
+  PlayerTest
+  master
+* orbitmech
+  remotes/origin/HEAD -> origin/master
+  remotes/origin/master
+  remotes/upstream/master
+```
+
+Note that this command also shows branches in your remote repositories.  Your local repository always has the _master_ branch, and in the example above there are also two other branches: _PlayerTest_ and _orbitmech_.  The start indicates that the current branch is _orbitmech_
+
+## Committing changes to the branch
+
+After creating the branch you will probably develop some code.  Any new files/changes that you make should be committed to the repository.  You can see the current status of the files using the following command:
+
+```bash
+$ git status
+```
+
+Git will tell you which files have been modified, and which ones are not tracked.  If there any new files that you have added and are not tracked, you need to tell git to start tracking them.
+
+```bash
+$ git add <file name>
+```
+
+Once you're ready to commit issue the following command:
+```bash
+$ git commit -a -m '<Descriptive message>'
+```
+
+This command commits all the changes and any new files that you specified to be tracked to your local repository.  The message you put in should be something meaningful describing (very briefly) what the changes are about - these comments will be visible in the main repository when you check push them through, so try not use generic, useless messages such as 'Committed some changes'.
+
+At this point your changes have been committed to your branch.  You can switch to another branch and when you revert back, the changes you just have made will be restored.
+
+## Switching to another branch
+
+There might be a need to switch to another branch - you might want to switch to master to make an update, or perhaps you're working on two things at the same time on different branches.  To switch to another branch issue the following command:
+
+```bash
+$ git switch <branch name>
+```
+
+The files in your directory will be changed to reflect the latest state of your branch.  You probably noticed that we have been switching to the _master_ branch on occasion.  Remember, to keep developing you need to switch back the the branch you're developing in.
+
+If you have trouble visualising what it means to switch branches, once again I refer you to git tutorial http://git-scm.com/book/en/Git-Branching
+  
+## Updating your current branch
+
+Sometimes, for whatever reason, you might want synchronise your current branch with the latest changes from the main repository.  To do this, you first need to make sure that your local _master_ branch is synchronised with the main repository - instruction on how to do that have been already given in the Syn
+
 
 ## Push to your forked repo master
 
