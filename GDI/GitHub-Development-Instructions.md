@@ -42,7 +42,7 @@ The local repository is where you will do all your development.  Once you're rea
 
 # Linking to other repos
 
-When you cloned your forked GitHub repository to your local machine, the local repository automatically sets-up a link to your forked repository, by adding it to the list of remote repositories.  To see the list of current remote repositories use the **git remote ** command.  You should see something like this:
+When you cloned your forked GitHub repository to your local machine, the local repository automatically sets-up a link to your forked repository, by adding it to the list of remote repositories.  To see the list of current remote repositories use the __git remote__ command.  You should see something like this:
 
 ```bash
 $ git remote -v
