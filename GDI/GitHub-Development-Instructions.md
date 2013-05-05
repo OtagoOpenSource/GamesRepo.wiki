@@ -178,11 +178,30 @@ $ git rebase master
 
 The last second line switched back to the branch you want to update, and the last line merges the changes from the master.  If everything goes well, all the changes will merge smoothly.  However, there is a slight chance that there will be conflicts.  These occur when the update needs to modify region of code that you have also changed and software is not sure how to resolve it.  You will need to manually resolve this conflict -- see section (not written yet).
 
-## Push to your forked repo master
+# Pushing your changes to the main repo
 
-Once you're feature/bug fix is ready to go into the main repository, you need to 
+Once you're feature/bug fix is ready to go into the main repository, you need to push it to the main repository.  There is a procedure that you need to follow. 
+
+## Merge your local branch to your local master
+
+You need to first merge whatever you've done in your branch to your _master_.  Remember that the main repo might have changes since you branched off, so it's advisable to synchronise your repo and rebase your branch first (see instruction in the previous section).  Then merge your branch to _master_:
+
+```bash
+$ git switch master
+$ git merge <branch name>
+```
+
+Hopefully there is no conflicts (if there are, they need to be resolved), and you can push the changes to your forked repo.
+
+```bash
+$ git push
+```
+
+You will be asked about your GitHub username and password and the changes will go into your forked repo.  At this point, by looking at your forked repository, other member of the team can see the changes you have made.
 
 ## Generate pull request
+
+In GitHub go to your forked repo and click on the Pull Request button.  
 
 # Resolving merge conflicts
 
