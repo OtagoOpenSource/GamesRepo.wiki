@@ -149,6 +149,8 @@ This command commits all the changes and any new files that you specified to be 
 
 At this point your changes have been committed to your branch.  You can switch to another branch and when you revert back, the changes you just have made will be restored.
 
+You can commit on your local branch as many times as you want.  
+
 ## Switching to another branch
 
 There might be a need to switch to another branch - you might want to switch to master to make an update, or perhaps you're working on two things at the same time on different branches.  To switch to another branch issue the following command:
@@ -163,10 +165,22 @@ If you have trouble visualising what it means to switch branches, once again I r
   
 ## Updating your current branch
 
-Sometimes, for whatever reason, you might want synchronise your current branch with the latest changes from the main repository.  To do this, you first need to make sure that your local _master_ branch is synchronised with the main repository - instruction on how to do that have been already given in the Syn
+Sometimes, for whatever reason, you might want synchronise your current branch with the latest changes from the main repository.  To do this, you first need to make sure that your local _master_ branch is synchronised with the main repository - instruction on how to do that have been already given in the section on synchronisig.  We'll just repeat the entire procedure here, including the update of your branch.
 
+```bash
+$ git fetch upstream
+$ git switch master
+$ git pull upstream master
+$ git push origin
+$ git switch <branch name>
+$ git rebase master
+```
+
+The last second line switched back to the branch you want to update, and the last line merges the changes from the master.  If everything goes well, all the changes will merge smoothly.  However, there is a slight chance that there will be conflicts.  These occur when the update needs to modify region of code that you have also changed and software is not sure how to resolve it.  You will need to manually resolve this conflict -- see section (not written yet).
 
 ## Push to your forked repo master
+
+Once you're feature/bug fix is ready to go into the main repository, you need to 
 
 ## Generate pull request
 
