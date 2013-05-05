@@ -50,22 +50,49 @@ origin	https://github.com/<your username>/GamesRepo.git (fetch)
 origin	https://github.com/<your username>/GamesRepo.git (push)
 ```
 
-This means that currently you have one remote repository setup called _origin_, and that's the link to your forked repository.  With time, people will be adding changes to the main repository, and you will need to update your repository to synchronise with the main version of the repository.  Therefore it's a good idea to add the main repository to the list of remotes - we will call this repository __upstream__.  
+This means that currently you have one remote repository setup called _origin_, and that's the link to your forked repository.  With time, people will be adding changes to the main repository, and you will need to update your repository to synchronise with the main version of the repository.  Therefore it's a good idea to add the main repository to the list of remotes - we will call this remote repository _upstream_.  
 
+```bash
+$ git remote add upstream https://github.com/OtagoOpenSource/GamesRepo
+```
 
+Now if you list all your remote repositories, you should see the following:
 
+```bash
+$ git remote -v
+origin	https://github.com/lechszym/GamesRepo.git (fetch)
+origin	https://github.com/lechszym/GamesRepo.git (push)
+upstream	https://github.com/OtagoOpenSource/GamesRepo.git (push)
+upstream	https://github.com/OtagoOpenSource/GamesRepo.git (fetch)
+```
 
 # Synchronising your local repo
 
-Your local repository keeps track of your local work.  But if changes have been main the the main repository, you need to update your local and your forked repository.  
+Once in a while you might want/need to synchronise your local repository with the main one.  This might be because you haven't worked for a while and there's been many changes since you last looked at the code.  Or perhaps while you're working on the code, someone has changed the main repository.  
 
-## Fetching the latest code from the OOS repo
+First fetch from the main repository (recall that we called the main repository _upstream_)
+```bash
+$ git fetch upstream
+```
+
+It's probably best to merge to your master, so that it mirrors the main repository.
 
 ```bash
 $ git switch master
 $ git pull upstream master
+```
+
+Then it's also a good idea to have you forked repository on GitHub in synch, and the easiest way is to push your syncrhonised master to your forked repository (which is referred to as _origin_)
+
+```bash
 $ git push origin
 ```
+
+If you're keen on shortcuts, you can just issue __git push__ without specifying the remote: the default remote is assumed to be _origin_)
+
+At this point the master branch of your local repository and your forked repository should be identical to the OOS master.
+
+Note: if you just have forked and cloned from the main and forked repository respectively, this synchronisation is not necessary - you probably have the latest version of the code.  At the same time, it doesn't hurt, and before you embark on creating a branch on your local repository, it's always a good idea to synchronise witht the latest version of OOS repository.
 
 
 ## Looking at other member's repo
