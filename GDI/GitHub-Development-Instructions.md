@@ -7,7 +7,7 @@ This document in not a tutorial on git.  For those not familiar with git it migh
 
 This document is a specific set of instructions (and a cheatsheet) for OtagoOpenSource/GamesRepo developers.  It describes the distributed version control, coding and submission system used for this project.  It is assumed that you have git installed on your machine.
 
-A less verbose version, which can be used as a git cheat sheet, can be found [[here|GitHub-CheatSheet]]
+A less verbose version, which can be used as a git cheat sheet, can be found [[here|GitHub-CheatSheet]].
 
 # Repository structure
 
