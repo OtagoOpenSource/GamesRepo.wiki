@@ -40,10 +40,30 @@ The local repository is where you will do all your development.  Once you're rea
 
 ![Commits](GDI/github3.png)
 
+# Linking to other repos
+
+When you cloned your forked GitHub repository to your local machine, the local repo automatically sets-up a link to your forked repo, by adding it to the list of remote repositories.  To see the list of current remote repositories do
+
+```bash
+$ git remote -v
+origin	https://github.com/lechszym/GamesRepo.git (fetch)
+origin	https://github.com/lechszym/GamesRepo.git (push)
+```
+
+
 
 # Synchronising your local repo
 
+Your local repository keeps track of your local work.  But if changes have been main the the main repository, you need to update your local and your forked repository.  
+
 ## Fetching the latest code from the OOS repo
+
+```bash
+$ git switch master
+$ git pull upstream master
+$ git push origin
+```
+
 
 ## Looking at other member's repo
 
