@@ -184,7 +184,7 @@ The last second line switched back to the branch you want to update, and the las
 
 # Pushing your changes to the main repo
 
-Once you're feature/bug fix is ready to go into the main repository, you need to push it to the main repository.  There is a procedure that you need to follow. 
+Once your feature/bug fix is ready to go into the main repository, you need to push it to the main repository.  There is a procedure that you need to follow. 
 
 ## Merge your local branch to your local master
 
