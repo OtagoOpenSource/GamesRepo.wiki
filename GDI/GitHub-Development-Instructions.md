@@ -147,29 +147,29 @@ Once you're ready to commit issue the following command:
 $ git commit -a -m '<Descriptive message>'
 ```
 
-This command commits all the changes and any new files that you specified to be tracked to your local repository.  The message you put in should be something meaningful describing (very briefly) what the changes are about - these comments will be visible in the main repository when you check push them through, so try not use generic, useless messages such as 'Committed some changes'.
+This command commits all the changes and any new files that you specified to be tracked to your local repository.  The message you put in should be something meaningful describing (very briefly) what the changes are about - these messages will be visible in the main repository when you push them through, so try not use generic, useless messages such as 'Committed some changes'.
 
 At this point your changes have been committed to your branch.  You can switch to another branch and when you revert back, the changes you just have made will be restored.
 
 You can commit on your local branch as many times as you want.  
 
-Warning - a very common mistake is for people to forget to __git add__ new files they have created.  You don't notice, because those files are on your local hard drive and so whenever you compile there is no issue.  But if you don't add them to git, all your merges and pushes will be missing those files, and the version in the main repository might fail to compile, because of missing dependencies.  
+Warning - a very common mistake is forgetting to __git add__ new files they have created.  You don't notice, because those files are on your local hard drive and so whenever you compile there is no issue.  But if you don't add them to git, all your merges and pushes will be missing those files, and the version in the main repository might fail to compile, because of missing dependencies.  
 
 ## Switching to another branch
 
-There might be a need to switch to another branch - you might want to switch to master to make an update, or perhaps you're working on two things at the same time on different branches.  To switch to another branch issue the following command:
+At some point you might need to switch to another branch - either to _master_ to make an update, or perhaps to another branch where you're working on another bug/feature.  To switch to another branch issue the following command:
 
 ```bash
 $ git switch <branch name>
 ```
 
-The files in your directory will be changed to reflect the latest state of your branch.  You probably noticed that we have been switching to the _master_ branch on occasion.  Remember, to keep developing you need to switch back the the branch you're developing in.
+The files in your directory will be changed to reflect the latest state of your branch.  You probably noticed that we have been switching to the _master_ branch on occasion.  Remember, to keep developing you need to switch back to the branch you're developing in.
 
 If you have trouble visualising what it means to switch branches, once again I refer you to git tutorial http://git-scm.com/book/en/Git-Branching
   
 ## Updating your current branch
 
-Sometimes, for whatever reason, you might want synchronise your current branch with the latest changes from the main repository.  To do this, you first need to make sure that your local _master_ branch is synchronised with the main repository - instruction on how to do that have been already given in the section on synchronisig.  We'll just repeat the entire procedure here, including the update of your branch.
+Sometimes, for whatever reason, you might want to synchronise your current local branch with the latest changes from the main repository.  To do this, you first need to make sure that your local _master_ branch is synchronised with the main repository.  Although instructions on how to do that have been already given in the section on synchronisig, we'll just repeat the entire procedure here, including the update of your branch:
 
 ```bash
 $ git fetch upstream
@@ -180,40 +180,40 @@ $ git switch <branch name>
 $ git rebase master
 ```
 
-The last second line switched back to the branch you want to update, and the last line merges the changes from the master.  If everything goes well, all the changes will merge smoothly.  However, there is a slight chance that there will be conflicts.  These occur when the update needs to modify region of code that you have also changed and software is not sure how to resolve it.  You will need to manually resolve this conflict -- see section (not written yet).
+The second-last line switches back your code to the branch you want to update.  The last line merges the changes from the master.  If everything goes well all the changes will merge smoothly.  However, there is a slight chance that there will be conflicts.  These occur when the update (from the main) happen to change the same region of the code that you have been changing. Usually git is will not know what to do in this situation, and so you will need to manually resolve these conflicts -- see section (not written yet).
 
 # Pushing your changes to the main repo
 
-Once your feature/bug fix is ready to go into the main repository, you need to push it to the main repository.  There is a procedure that you need to follow. 
+Once your feature/bug fix is ready, you can push it to the main repository.  There is a procedure that you need to follow. 
 
 ## Merge your local branch to your local master
 
-You need to first merge whatever you've done in your branch to your _master_.  Remember that the main repo might have changes since you branched off, so it's advisable to synchronise your repo and rebase your branch first (see instruction in the previous section).  Then merge your branch to _master_:
+First, you need to merge whatever you've done in your branch to your _master_.  Remember that the main repository might have changed since you branched off, so it's advisable to synchronise your local repository and rebase your branch before the merge (see instruction in the previous section).  Then merge your branch to _master_:
 
 ```bash
 $ git switch master
 $ git merge <branch name>
 ```
 
-Hopefully there is no conflicts (if there are, they need to be resolved), and you can push the changes to your forked repo.
+Hopefully there is no conflicts (if there are, they need to be resolved), and you can push the changes to your forked repository.
 
 ```bash
 $ git push
 ```
 
-You will be asked about your GitHub username and password and the changes will go into your forked repo.  At this point, by looking at your forked repository, other member of the team can see the changes you have made.
+You will be asked for your GitHub username and password.  After that the changes will go into your forked repository.  Now other member of the team can see the changes you have made (if they choose to take a look at your forked repository).
 
 ## Generate pull request
 
-On GitHub go to your forked repo and click on the Pull Request button.  A page will come up which will ask you to confirm what repository do you want to pull from to where.  Default setting should be the correct one - OOS main will be pulling changes from your forked repository.  Now you will get a page where you can describe what you have done.  If there's an issue created for the work you did you can also link this pull request to an issue by using syntax __#< issue number >__ in your description.
+On GitHub go to your forked repository and click on the Pull Request button.  A page will come up asking you to confirm what repository do you want to pull from to where.  The default setting should be the correct one - OOS main will be pulling changes from your forked repository.  Now you will get a page where you can describe what you have done.  If an issue has be created for the work you did, you can link this pull request to the issue by using syntax __#< issue number >__ in your description.
 
 ## Wait for a review
 
-Team member who are watching the main repository (and all of them should be) will see your pull request.  You need to wait for code review.  Anybody from the team can do a review - you can ask someone specifically to do a review for you, or just wait until someone does it.  If enough time passes and no one is reviewing your code, just send a reminder e-mail to the team (or make a comment in the issue, or pull request) that you're still waiting.
+Team members who are watching the main repository (and all of them should be) will see your pull request.  You need to wait for the code review.  Anybody from the team can do a review - you can ask someone specifically to do a review for you, or just wait until someone does it.  If enough time passes and no one is reviewing your code, just send a reminder e-mail to the team (or make a comment in the issue, or pull request) to let everyone know that you're still waiting.
 
-The reviewer will indicate if any changes should be make by putting comments in your pull request.  If changes are suggeste, you can discuss - through comments of the pull request.  If you're given the OK you are almost ready to complete the pull request.  However, you need to give the other members at least two days from the generation of the pull request a chance to review your code.  So, even if you get an OK after an hour since generating your request, wait until the two days is up.  After that, having at least one review (and no other that demand some changes) you can complete the pull request.  Follow the steps on GitHub and your code should end up in the main repository.  Now, everyone else should syncrhonise with their _upstream_ to get your changes.
+The reviewer will indicate if any changes should be made by commenting in your pull request.  If changes are suggested, you can discuss - through those comments.  If your code is given the OK, you are almost ready to complete the pull request.  However, you give the other team members a chance to review your code - at least two days from the generation of the pull request.  So, even if you get an OK after an hour of generating the request, wait until the two days are up.  After that, having at least one reviewer, and no suggested changes, you can complete the pull request.  Follow the steps on GitHub and your code should end up in the main repository.  Now, everyone else can synchronise with their _upstream_ to get your changes.
 
-If your reviewer ask for changes, it is possible to do this without creating a new pull request (you can make changes and incorporate them into the pull request).  However, once your pull request is compete and changes went into the main repo, you need to follow the process from the beginning - create a branch on your local repo, merge to master, push to origin, and generate pull request.  
+If your reviewer asks for changes, it is possible to do make them without creating a new pull request (you can incorporate them into the existing pull request).  However, once your pull request is complete and changes have gone into the main repository, you need to follow the process from the beginning - create a branch on your local repository, make the changes, merge to master, push to origin, and generate a pull request.  
 
 
 # Resolving merge conflicts
