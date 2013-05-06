@@ -205,7 +205,7 @@ You will be asked about your GitHub username and password and the changes will g
 
 ## Generate pull request
 
-In GitHub go to your forked repo and click on the Pull Request button.  A page will come up which will ask you to confirm what repository do you want to pull from to where.  Default setting should be the correct one - OOS main will be pulling changes from your forked repository.  Now you will get a page where you can describe what you have done.  If there's an issue created for the work you did you can also link this pull request to an issue by using syntax __#< issue number >__ in your description.
+On GitHub go to your forked repo and click on the Pull Request button.  A page will come up which will ask you to confirm what repository do you want to pull from to where.  Default setting should be the correct one - OOS main will be pulling changes from your forked repository.  Now you will get a page where you can describe what you have done.  If there's an issue created for the work you did you can also link this pull request to an issue by using syntax __#< issue number >__ in your description.
 
 ## Wait for a review
 
