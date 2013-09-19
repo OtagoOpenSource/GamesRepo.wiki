@@ -8,7 +8,8 @@ Unreal tournament-like match where players battle it out in a multi-planetoid (t
 
 # Background story
 
--- Only if applicable
+Aliens battling each other...
+
 
 # Objective
 
