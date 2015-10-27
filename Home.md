@@ -1,16 +1,9 @@
 # Welcome to the Games Repo wiki! 
 
-All ideas, possible features can be added here.
+All ideas, possible features can be added here.  It would be great if everyone just added their thoughts, ideas or whatever to share and discuss.  So far we have decided to implement a "Space Battle" game. More is explained about the [space game concept here](https://github.com/OtagoOpenSource/GamesRepo/wiki/Game:--Codename-%27Satellite%27).
 
-We decided to try keep things simple first. Starting with a large game would probably by a slow grueling process when most of the time is spent of content creation such as the 3D models, textures, sounds etc.
-
-It would be great if everyone just added their thoughts, ideas or whatever to share and discuss:
-
+## Game Design Document
 [Game Design Document](https://github.com/OtagoOpenSource/GamesRepo/wiki/Game-Design-Document)
-
-So far we have decided to implement a "Space Battle" game. More is explained about the [space game concept here](https://github.com/OtagoOpenSource/GamesRepo/wiki/Game:--Codename-%27Satellite%27).
-
-![Otago Open Source games splash](http://i45.tinypic.com/14v78cm.png)
 
 ## Development
 
