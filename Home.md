@@ -11,12 +11,3 @@ If you want to contribute, you may want to take a look at the [instructions](htt
 
 To an idea of our software architecture, refer to the [Software Design Document](https://github.com/OtagoOpenSource/GamesRepo/wiki/Software-Design-Document)
 
-## Jenkins
-
-[![jenkins logo](http://jenkins-ci.org/sites/default/files/jenkins_logo.png)](http://timatooth.com:8080/job/Otago%20Open%20Source%20Graphics/)
-
-Once we begin pushing content to GitHub, we can tell it to sent a notification to a build server to compile the latest updates. Email notifications can be sent out when something breaks the build. This will save testers from needing to compile the game themselves on their computer to run it. Bugs can be referenced to a specific build # which increments after each change in the game. I already have a Jenkins CI server set up ready to go once we have code to build.
-
-For those interested in how it works, jME SDK automatically creates an ant build script when a project is created. When a 'push' is sent to the git repository, GitHub sends a 'service hook' to Jenkins which runs the script immediately and displays the output in a fancy web page. It also archives the jar files and can do post-build steps such as producing a "latest build" download link page.
-
-[Jenkins Build Server](http://timatooth.com:8080/job/Otago%20Open%20Source%20Graphics/)
