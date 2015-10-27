@@ -6,7 +6,18 @@ All ideas, possible features can be added here.  It would be great if everyone j
 
 ## Development
 
+### Git
+
 If you want to contribute, you may want to take a look at the [instructions](https://github.com/OtagoOpenSource/GamesRepo/wiki/GitHub-Development-Instructions) on our development and version control scheme works over github for this project.
 
-To an idea of our software architecture, refer to the [Software Design Document](https://github.com/OtagoOpenSource/GamesRepo/wiki/Software-Design-Document)
+### Game Project
+
+The game is written in Unity.  The project to open in Unity Editor is the ```Satellite``` directory in the root folder of the repository.  Code is written in C#.    
+
+Right now the project is in the prototype stage.
+
+### Avatar movement Prototype
+ 
+
+
 
