@@ -10,7 +10,7 @@ Options:
 * Players could go into orbits
 * Players' missiles could become satellites (so you might have to be weary of your own missiles)
 
-Other variant:
+Other variants:
 * You cannot leave your planetoid (but still are able to run around)
 * You have a gravity/antigravity gun, which you can aim at other planets and fire to change their movement/orbit
 * The objective is not to shoot the other player directly but to cause their planet to spiral into a sun/black whole/etc
