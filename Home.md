@@ -25,7 +25,8 @@ In Unity Editor load the AvatarProto scene from ```Assets/Scenes```.  This proto
 A simple planetary system is implemented as well, based on the version than way back in jMonkey.  This one uses Unity's game object hierarchy to figure out centers of attractions for different planetoids.  This makes the simulation slightly easier, as it was found previously that doing realistic, all body computation for gravitational forces makes for very unstable planetary systems.
 
 Controls - AWSD for movement, SPACE to jump.   
- 
+
+![AvatarProto scene](images/avatarproto1.png) 
 
 
 
