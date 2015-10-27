@@ -26,7 +26,7 @@ A simple planetary system is implemented as well, based on the version than way 
 
 Controls - AWSD for movement, SPACE to jump.   
 
-![AvatarProto scene](images/avatarproto1.png) 
+![](images/avatarproto1.png) 
 
 
 
