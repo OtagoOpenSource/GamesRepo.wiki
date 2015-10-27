@@ -26,7 +26,7 @@ A simple planetary system is implemented as well, based on the version than way 
 
 Controls - AWSD for movement, SPACE to jump.   
 
-![](images/avatarproto1.png) 
+![](https://github.com/OtagoOpenSource/GamesRepo/wiki/images/avatarproto1.png) 
 
 
 
