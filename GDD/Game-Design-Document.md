@@ -4,11 +4,11 @@
 
 # Basic concept
 
-Unreal tournament-like match where players battle it out in a multi-planetoid (tiny planets) system. Player's are able to run around a planet, travel to other planets, and fire missiles at each other.  Other player start on other planets, and the whole system is in motion, rotating around some centre of gravity and/or each other.  Last player standing wins.
+Unreal tournament-like match where players battle it out in a multi-planetoid (tiny planets) system. Player's are able to run around a planet, gather resources, travel to other planets, and fire missiles at each other.  Other player starts on another planetoid.  The whole system is in motion, planetoids rotating around some centre of gravity and/or each other.  Last player standing wins.
 
 # Background story
 
-Aliens battling each other...
+...
 
 
 # Objective
